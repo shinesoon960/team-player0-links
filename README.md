@@ -7,7 +7,11 @@
 
 ## 링크 넣는 방법 (10초)
 
-`links.json` 만 수정하면 됩니다. 저장(=커밋) 후 Render가 자동으로 다시 배포합니다.
+`links.json` 만 수정하면 됩니다.
+
+1. GitHub에서 `links.json` → 연필(Edit) → `url` 수정 → **Commit changes**
+2. Render 대시보드 → `team-player0-links` → **Manual Deploy** → **Deploy latest commit** (약 8초)
+   - 또는 토토에게 "링크 넣었어, 배포해줘"라고 하면 바로 반영됩니다.
 
 | 위치 | 바꾸는 것 |
 | --- | --- |
@@ -29,7 +33,8 @@
 
 - `url` 이 `null` 이면 → **Coming Soon** (누르면 안내 토스트)
 - `url` 에 주소를 넣으면 → **보기 ↗** 버튼으로 즉시 활성화 (새 창, `rel="sponsored"`)
-- GitHub 웹에서 `links.json` → 연필(Edit) → 수정 → Commit changes 로도 10초면 됩니다.
+
+> 참고: 현재 저장소는 Render GitHub App을 연결하지 않은 public repo(Blueprint) 방식이라 push만으로는 자동 배포되지 않습니다. 위처럼 Manual Deploy 한 번이 필요합니다. push 시 자동 배포를 원하면 GitHub에 Render 앱을 설치(이 저장소만 선택)하면 됩니다.
 
 ## 파일
 
@@ -44,5 +49,6 @@
 ## Render 배포 정보
 
 - GitHub: <https://github.com/shinesoon960/team-player0-links> (public)
-- Render: Static Site · Free · Publish directory `.`
+- Render Blueprint: `team-player0-links` (Blueprint ID `exs-dcjmj5l9el5s73a6etv0`)
+- Service ID: `srv-dcjmj8ifngtc73ecaaqg` · Static Site · Free · Publish directory `.`
 - 라이브: <https://team-player0-links.onrender.com>
