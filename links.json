@@ -1,0 +1,153 @@
+{
+  "_readme": "이 파일만 수정하면 페이지에 바로 반영됩니다. url 에 링크를 넣으면 'Coming Soon' 이 활성 버튼으로 바뀝니다. url 이 null 이면 준비중 상태로 표시됩니다.",
+  "profile": {
+    "handle": "@team.player0",
+    "name": "박광순",
+    "verified": true,
+    "flag": "🇰🇷",
+    "tagline": "Korean Food Creator",
+    "bio": "한/영 병기 글로벌 K-Food 먹방 & 게임 챌린지",
+    "stats": [
+      { "value": "34K+", "label": "Followers" },
+      { "value": "44M+", "label": "Reel Views" },
+      { "value": "12.18M", "label": "Top Reel" }
+    ]
+  },
+  "contact": {
+    "email": "vrhkdtnsdl@gmail.com",
+    "mailSubject": "[Brand Collab] @team.player0 광고·협찬 문의",
+    "mailBody": "안녕하세요, @team.player0 박광순입니다.\n\n브랜드/제품명:\n협업 유형 (브랜디드 릴스 / 제품 협찬 등):\n희망 일정:\n예산:\n\n감사합니다."
+  },
+  "mediaKit": {
+    "stats": [
+      { "value": "34K+", "label": "Instagram Followers", "tone": "mint" },
+      { "value": "44M+", "label": "Total Reel Views", "tone": "hot" },
+      { "value": "12.18M", "label": "Top Reel Views", "tone": "" },
+      { "value": "15", "label": "Reels · 18 Posts", "tone": "" }
+    ],
+    "topReelsTitle": "대표 릴스 TOP 5",
+    "topReelsNote": "Instagram Reels 실측 조회수 기준",
+    "topReels": [
+      { "rank": "01", "views": "1,218만", "en": "12.18M", "ratio": 100 },
+      { "rank": "02", "views": "830.4만", "en": "8.30M", "ratio": 68 },
+      { "rank": "03", "views": "637.2만", "en": "6.37M", "ratio": 52 },
+      { "rank": "04", "views": "425.1만", "en": "4.25M", "ratio": 35 },
+      { "rank": "05", "views": "224.9만", "en": "2.25M", "ratio": 18 }
+    ],
+    "formatTitle": "주요 포맷",
+    "formatLines": [
+      "한/영 병기 글로벌 K-Food 먹방 & 게임 챌린지",
+      "가위바위보 · 묵찌빠 · 눈치싸움 · 주사위 게임",
+      "불닭볶음면 · 치킨 · 엽떡 · 피자 · KFC 등 매운맛·인기 메뉴 중심"
+    ],
+    "collabTitle": "협업 가능 분야",
+    "collabAreas": [
+      "식품",
+      "프랜차이즈",
+      "음료",
+      "간편식",
+      "배달앱",
+      "브랜디드 릴스"
+    ],
+    "footNote": "@team.player0 · 박광순 — Korean Food Creator"
+  },
+  "picks": {
+    "title": "K-Food & Challenge Picks",
+    "sub": "먹방 · 게임템 추천",
+    "tabs": [
+      {
+        "id": "global",
+        "flag": "🌍",
+        "label": "글로벌",
+        "platform": "Amazon",
+        "disclosure": "As an Amazon Associate, I earn from qualifying purchases.",
+        "items": [
+          {
+            "icon": "ramen",
+            "name": "불닭볶음면",
+            "en": "Buldak Spicy Ramen",
+            "desc": "챌린지 영상 최다 등장 메뉴",
+            "url": null
+          },
+          {
+            "icon": "sauce",
+            "name": "불닭소스",
+            "en": "Buldak Hot Sauce",
+            "desc": "집에서 즐기는 매운맛 챌린지",
+            "url": null
+          },
+          {
+            "icon": "dice",
+            "name": "챌린지 게임 소품",
+            "en": "Challenge Game Props",
+            "desc": "가위바위보 · 주사위 · 눈치싸움",
+            "url": null
+          }
+        ]
+      },
+      {
+        "id": "kr",
+        "flag": "🇰🇷",
+        "label": "국내",
+        "platform": "Coupang",
+        "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
+        "items": [
+          {
+            "icon": "ramen",
+            "name": "불닭볶음면",
+            "en": "Buldak Spicy Ramen",
+            "desc": "챌린지 영상 최다 등장 메뉴",
+            "url": null
+          },
+          {
+            "icon": "sauce",
+            "name": "불닭소스",
+            "en": "Buldak Hot Sauce",
+            "desc": "집에서 즐기는 매운맛 챌린지",
+            "url": null
+          },
+          {
+            "icon": "dice",
+            "name": "챌린지 게임 소품",
+            "en": "Challenge Game Props",
+            "desc": "가위바위보 · 주사위 · 눈치싸움",
+            "url": null
+          }
+        ]
+      }
+    ],
+    "emptyToast": "제휴 링크 연결 준비 중이에요. 곧 열릴 예정!",
+    "goLabel": "보기"
+  },
+  "channels": [
+    {
+      "id": "threads",
+      "name": "Threads",
+      "handle": "@team.player0",
+      "url": "https://www.threads.com/@team.player0"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "handle": "@team.player0",
+      "url": "https://www.instagram.com/team.player0/"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube Shorts",
+      "handle": "@team.player0",
+      "url": null
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "handle": "@team.player0",
+      "url": null
+    }
+  ],
+  "channelsEmptyToast": "채널 오픈 준비 중이에요.",
+  "soonLabel": "Coming Soon",
+  "footer": {
+    "copyright": "© 2026 @team.player0 · 박광순"
+  }
+}
